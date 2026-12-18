@@ -1,0 +1,28 @@
+[
+  {
+    "title": "BookRate",
+    "category": "WEB DEVELOPMENT",
+    "description": "A book discovery and review platform where users can explore books, share reviews, and manage their profiles.",
+    "technologies": [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB"
+    ],
+    "github": "https://github.com/Neh3m/Bookrate",
+    "demo": ""
+  },
+  {
+    "title": "Telegram PDF Bot",
+    "category": "AUTOMATION",
+    "description": "A Python automation experiment exploring HTTP requests and web scraping to find book-related PDF resources through Telegram.",
+    "technologies": [
+      "Python",
+      "Requests",
+      "BeautifulSoup",
+      "Telegram API"
+    ],
+    "github": "",
+    "demo": ""
+  }
+]

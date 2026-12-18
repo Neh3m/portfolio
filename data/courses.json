@@ -1,0 +1,48 @@
+
+[
+  {
+    "title": "React.js & Firebase Project",
+    "platform": "Udemy",
+    "category": "IN PROGRESS",
+    "status": "in-progress",
+    "period": "",
+    "url": "https://www.udemy.com/course/reactjs-firebase-project/",
+    "certificate": ""
+  },
+  {
+    "title": "Complete Ethical Hacking Bootcamp",
+    "platform": "Udemy",
+    "category": "IN PROGRESS",
+    "status": "in-progress",
+    "period": "",
+    "url": "https://www.udemy.com/course/complete-ethical-hacking-bootcamp-zero-to-mastery/",
+    "certificate": ""
+  },
+  {
+    "title": "Tailwind CSS Projects",
+    "platform": "Udemy",
+    "category": "IN PROGRESS",
+    "status": "in-progress",
+    "period": "",
+    "url": "https://www.udemy.com/course/tailwind-css-projects/",
+    "certificate": ""
+  },
+  {
+    "title": "Cyber Security and Privacy",
+    "platform": "NPTEL",
+    "category": "COMPLETED",
+    "status": "completed",
+    "period": "Jul–Dec 2023",
+    "url": "",
+    "certificate": ""
+  },
+  {
+    "title": "Cloud Computing and Distributed Systems",
+    "platform": "NPTEL",
+    "category": "COMPLETED",
+    "status": "completed",
+    "period": "Jan–Apr 2024",
+    "url": "",
+    "certificate": ""
+  }
+]
